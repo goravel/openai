@@ -6,7 +6,8 @@ toolchain go1.27.4
 
 require (
 	github.com/goravel/framework v1.18.1
-	github.com/openai/openai-go/v3 v3.109.0
+	github.com/openai/openai-go/v3 v3.111.0
+	github.com/openai/openai-go/v4 v4.3.0
 	github.com/stretchr/testify v1.12.1
 )
 
@@ -47,9 +48,9 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/spf13/cast v1.10.0 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
-	github.com/tidwall/gjson v1.20.1 // indirect
+	github.com/tidwall/gjson v1.20.6 // indirect
 	github.com/tidwall/match v1.1.1 // indirect
-	github.com/tidwall/pretty v1.2.1 // indirect
+	github.com/tidwall/pretty v1.3.0 // indirect
 	github.com/tidwall/sjson v1.2.5 // indirect
 	github.com/urfave/cli/v3 v3.10.1 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
