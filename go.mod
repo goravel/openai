@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.27.5
 
 require (
-	github.com/goravel/framework v1.18.1-0.20261216080656-c04aa0fac677
+	github.com/goravel/framework v1.19.0
 	github.com/openai/openai-go/v3 v3.111.0
 	github.com/stretchr/testify v1.12.1
 )
